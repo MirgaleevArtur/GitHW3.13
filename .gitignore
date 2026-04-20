@@ -1,0 +1,28 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build outputs
+target/
+build/
+out/
+tmp/
+*.class
+*.jar
+*.war
+*.ear
+
+*_old
+*_backup
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
+node_modules/
